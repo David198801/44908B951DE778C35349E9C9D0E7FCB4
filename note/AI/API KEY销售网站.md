@@ -73,9 +73,17 @@ https://worldclaw.ai/
 
 # 酒馆
 
-deepseek官网
+ofox
+
+quickrouter
+
+AiHubMix
 
 硅基流动
+
+commandcode
+
+deepseek官网
 
 opencode go
 
@@ -95,7 +103,7 @@ Vercel AI Gateway，glm设置好路由，用zai的会有外审
 
 火山方舟（仅豆包填表，其余有外审）
 
-AiHubMix
+
 
 
 

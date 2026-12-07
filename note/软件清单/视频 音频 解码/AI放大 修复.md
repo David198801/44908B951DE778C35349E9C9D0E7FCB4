@@ -14,6 +14,8 @@ https://github.com/AaronFeng753/Waifu2x-Extension-GUI
 
 Magpie，https://github.com/Z-Dante/Magpie/releases
 
+optiscaler
+
 
 
 算法：
